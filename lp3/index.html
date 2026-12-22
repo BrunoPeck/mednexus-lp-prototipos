@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>LP3: Pacientes particulares | MedNexus</title>
+<meta name="description" content="Protótipo da página de captação de médicos da MedNexus, com foco em pacientes particulares.">
+<meta name="theme-color" content="#0E4A59">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="preload" href="../assets/red-hat-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<!-- RASTREIO: protótipo SEM GTM, pixel ou analytics, de propósito.
+     Na versão final, o snippet do GTM do site entra aqui, no <head>, e o <noscript> logo depois do <body>.
+     Os botões já têm data-event="whatsapp_click" e data-location="lp3_..." para o evento whatsapp_click. -->
+</head>
+<body class="lp3">
+<!-- RASTREIO: <noscript> do GTM entra aqui na versão final. -->
+<p class="prototipo">Protótipo</p>
+<p class="exclusivo">EXCLUSIVO PARA MÉDICOS</p>
+<div class="marca"><div class="largura"><img src="../assets/logo-mednexus.webp" width="477" height="82" alt="MedNexus"></div></div>
+<main>
+  <div class="abertura">
+    <div class="largura">
+      <div class="promessa">
+        <h1>Quantas consultas de convênio você faz para chegar no valor de uma particular?</h1>
+        <p>Na sua cidade tem gente procurando a sua especialidade no Google, disposta a pagar pela consulta. Com a MedNexus, ela encontra o seu perfil e chama direto no WhatsApp da sua secretária.</p>
+        <a class="botao" href="https://api.whatsapp.com/send?phone=5531995737575&amp;text=Oi%2C%20tenho%20d%C3%BAvidas%20e%20quero%20conhecer%20a%20MedNexus%20%28LP3%29" target="_blank" rel="noopener" data-event="whatsapp_click" data-location="lp3_hero"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.500 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.400-.7-2.400-1.300-3.300-2.900-.2-.4.3-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.8.9-1 1.800-.8 2.800.2 1.100.9 2.200 1.100 2.400.1.2 2 3.200 5 4.300 1.900.8 2.600.8 3.500.7.6-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.2-.2-.2-.5-.4Z"/></svg>Quero ver como funciona</a>
+      </div>
+      <section class="imprensa" aria-labelledby="imprensa">
+        <h2 id="imprensa">A MedNexus na imprensa</h2>
+        <ul>
+          <li><a href="https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/17/mednexus-ajuda-medicos-a-atrair-pacientes-particulares-1.ghtml" target="_blank" rel="noopener"><span class="logo"><img src="../assets/valor.webp" width="360" height="130" alt="Valor Econômico"></span><span><strong>MedNexus ajuda médicos a atrair pacientes particulares</strong><small>Conteúdo de marca</small></span></a></li>
+          <li><a href="https://revistapegn.globo.com/conteudo-de-marca/pressworks/noticia/2026/12/mednexus-revoluciona-a-captacao-de-pacientes-1.ghtml" target="_blank" rel="noopener"><span class="logo pegn"><img src="../assets/pegn.webp" width="360" height="169" alt="Pequenas Empresas &amp; Grandes Negócios"></span><span><strong>MedNexus revoluciona a captação de pacientes</strong><small>Conteúdo de marca</small></span></a></li>
+          <!-- G1 e Estadão: incluir aqui, no mesmo formato, quando houver link publicado. -->
+        </ul>
+      </section>
+      <figure>
+        <div class="conversa">
+          <header><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-4.300 3.800-6.500 8-6.500s7.400 2.200 8 6.500"/></svg></span><b>Secretária do consultório</b></header>
+          <p class="balao">Olá! Vi o perfil do doutor na MedNexus. O atendimento é particular, certo?</p>
+          <p class="balao resposta">Isso mesmo! Qual dia fica melhor para você?</p>
+          <p class="balao">Quinta de manhã.</p>
+        </div>
+        <figcaption class="legenda">Conversa ilustrativa.</figcaption>
+      </figure>
+    </div>
+  </div>
+  <section class="secao">
+    <div class="largura dupla">
+      <div>
+        <h2>Agenda cheia de convênio nem sempre é agenda que compensa</h2>
+        <p>A conta você já conhece: agenda cheia, dia corrido e pouco sobrando no fim do mês.</p>
+        <p>Você não precisa de mais pacientes. Precisa de mais pacientes particulares.</p>
+      </div>
+      <form class="conta" aria-labelledby="conta-t" onsubmit="return false">
+        <h3 id="conta-t">Faça a conta do seu consultório</h3>
+        <label for="conv">Quanto o convênio paga por consulta</label>
+        <div class="campo"><span>R$</span><input id="conv" inputmode="decimal" autocomplete="off" maxlength="9"></div>
+        <label for="part">Quanto você cobra na particular</label>
+        <div class="campo"><span>R$</span><input id="part" inputmode="decimal" autocomplete="off" maxlength="9"></div>
+        <output for="conv part" id="res">Preencha os dois valores para ver a conta.</output>
+        <small>A conta fica só na sua tela. Nada é enviado.</small>
+      </form>
+    </div>
+  </section>
+  <section class="secao papel">
+    <div class="largura dupla">
+      <div>
+        <h2>Antes de chamar, o paciente já sabe que é particular</h2>
+        <p>No seu perfil, ele vê a sua especialidade, a sua formação, onde você atende e a forma de atendimento.</p>
+        <p>Quando chega no WhatsApp da sua secretária, a conversa já parte daí.</p>
+        <a class="botao" href="https://api.whatsapp.com/send?phone=5531995737575&amp;text=Oi%2C%20tenho%20d%C3%BAvidas%20e%20quero%20conhecer%20a%20MedNexus%20%28LP3%29" target="_blank" rel="noopener" data-event="whatsapp_click" data-location="lp3_perfil"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.500 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.400-.7-2.400-1.300-3.300-2.900-.2-.4.3-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.8.9-1 1.800-.8 2.800.2 1.100.9 2.200 1.100 2.400.1.2 2 3.200 5 4.300 1.900.8 2.600.8 3.500.7.6-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.2-.2-.2-.5-.4Z"/></svg>Quero ver como funciona</a>
+      </div>
+      <figure>
+        <div class="perfil">
+          <div class="cabeca"><span class="foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-4.300 3.800-6.500 8-6.500s7.400 2.200 8 6.500"/></svg></span><div><h3>Seu nome</h3><span>Sua especialidade</span></div></div>
+          <dl>
+            <div><dt>Formação</dt><dd>Graduação, residência e títulos</dd></div>
+            <div class="destaque"><dt>Atendimento</dt><dd>Particular</dd></div>
+            <div><dt>Local</dt><dd>Endereço do consultório</dd></div>
+            <div><dt>Contato</dt><dd>WhatsApp da secretária</dd></div>
+          </dl>
+        </div>
+        <figcaption class="legenda escura">Exemplo ilustrativo de perfil.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="largura">
+      <h2>Como o paciente particular chega até você</h2>
+      <ol class="etapas">
+        <li><h3>Montamos o seu perfil</h3><p>Entendemos a sua especialidade, a sua cidade e o tipo de paciente que você quer atender.</p></li>
+        <li><h3>O paciente encontra você</h3><p>Quem procura a sua especialidade na internet chega ao seu perfil e conhece o seu atendimento.</p></li>
+        <li><h3>A sua secretária recebe o contato</h3><p>O paciente chama direto no WhatsApp do consultório, e a conversa segue para o agendamento.</p></li>
+      </ol>
+      <a class="botao" href="https://api.whatsapp.com/send?phone=5531995737575&amp;text=Oi%2C%20tenho%20d%C3%BAvidas%20e%20quero%20conhecer%20a%20MedNexus%20%28LP3%29" target="_blank" rel="noopener" data-event="whatsapp_click" data-location="lp3_como_funciona"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.500 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.400-.7-2.400-1.300-3.300-2.900-.2-.4.3-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.8.9-1 1.800-.8 2.800.2 1.100.9 2.200 1.100 2.400.1.2 2 3.200 5 4.300 1.900.8 2.600.8 3.500.7.6-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.2-.2-.2-.5-.4Z"/></svg>Quero ver como funciona</a>
+    </div>
+  </section>
+  <section class="secao papel">
+    <div class="largura dupla alto">
+      <div>
+        <h2>Você atende com calma. A&nbsp;gente cuida da captação.</h2>
+        <p>A MedNexus é uma fonte a mais de pacientes. As suas indicações, as suas redes e os convênios que você quiser manter continuam como estão.</p>
+      </div>
+      <ul class="ganhos"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg><div><b>Sem investir em anúncios</b><p>Você não paga tráfego nem contrata gestor.</p></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg><div><b>Sem gravar vídeos</b><p>Você não precisa produzir conteúdo para redes sociais.</p></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg><div><b>Sem intermediário na conversa</b><p>O contato vai direto para a sua secretária.</p></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg><div><b>Com a nossa equipe por perto</b><p>A gente faz a configuração e acompanha você.</p></div></li></ul>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="largura">
+      <h2>Perguntas frequentes</h2>
+      <div class="faq"><details><summary>Preciso deixar de atender convênio?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><p>Não. Essa decisão é sua. O seu perfil mostra a forma de atendimento que você escolher: particular, convênio ou os dois.</p></details><details><summary>Vocês garantem um número de pacientes?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><p>Não. O resultado varia conforme a especialidade, a cidade e a sua agenda. O nosso trabalho é colocar o seu perfil diante de quem já procura a sua especialidade.</p></details><details><summary>Preciso investir em tráfego pago?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><p>Não. A captação é orgânica: o paciente que procura a sua especialidade encontra o seu perfil e chama no WhatsApp da sua secretária.</p></details><details><summary>Quanto custa?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><p>A MedNexus funciona por plano. A nossa equipe apresenta os valores e o que cada plano inclui pelo WhatsApp.</p></details><details><summary>Quando eu posso começar?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><p>A configuração começa logo após a assinatura do plano.</p></details></div>
+    </div>
+  </section>
+  <section class="fecho">
+    <div class="largura">
+      <h2>Quem procura a sua especialidade vai encontrar você ou outro médico?</h2>
+      <p>Fale com a nossa equipe por WhatsApp e veja como funciona na sua especialidade.</p>
+      <a class="botao" href="https://api.whatsapp.com/send?phone=5531995737575&amp;text=Oi%2C%20tenho%20d%C3%BAvidas%20e%20quero%20conhecer%20a%20MedNexus%20%28LP3%29" target="_blank" rel="noopener" data-event="whatsapp_click" data-location="lp3_final"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.500 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.400-.7-2.400-1.300-3.300-2.900-.2-.4.3-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.8.9-1 1.800-.8 2.800.2 1.100.9 2.200 1.100 2.400.1.2 2 3.200 5 4.300 1.900.8 2.600.8 3.500.7.6-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.2-.2-.2-.5-.4Z"/></svg>Quero ver como funciona</a>
+    </div>
+  </section>
+</main>
+<footer class="rodape">
+  <div class="largura">
+    <img src="../assets/logo-mednexus.webp" width="477" height="82" alt="MedNexus" loading="lazy">
+    <div>
+      <p>MedNexus Ltda. | CNPJ 44.070.643/0001-87 | Nova Lima, MG</p>
+      <ul>
+        <li><a href="tel:+5531995737575">+55 31 9 9573-7575</a></li>
+        <li><a href="mailto:suporte@mednexus.com.br">suporte@mednexus.com.br</a></li>
+        <li><a href="mailto:administrativo@mednexus.com.br">administrativo@mednexus.com.br</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://mednexus.com.br/termos-de-uso/">Termos de Uso</a></li>
+        <li><a href="https://mednexus.com.br/politica-de-privacidade/">Política de Privacidade</a></li>
+      </ul>
+    </div>
+    <p>© 2024–2026 MedNexus. Todos os direitos reservados.</p>
+  </div>
+</footer>
+<div class="fixo"><a class="botao" href="https://api.whatsapp.com/send?phone=5531995737575&amp;text=Oi%2C%20tenho%20d%C3%BAvidas%20e%20quero%20conhecer%20a%20MedNexus%20%28LP3%29" target="_blank" rel="noopener" data-event="whatsapp_click" data-location="lp3_fixo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.500 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.400-.7-2.400-1.300-3.300-2.900-.2-.4.3-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.8.9-1 1.800-.8 2.800.2 1.100.9 2.200 1.100 2.400.1.2 2 3.200 5 4.300 1.900.8 2.600.8 3.500.7.6-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.2-.2-.2-.5-.4Z"/></svg>Quero ver como funciona</a></div>
+<script>
+// Botão fixo: aparece só quando nenhum outro botão de WhatsApp está na tela.
+(function(){
+  var fixo=document.querySelector('.fixo'),na=new Set();
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){e.isIntersecting?na.add(e.target):na.delete(e.target)});
+    fixo.classList.toggle('visivel',na.size===0);
+  });
+  document.querySelectorAll('main .botao').forEach(function(b){io.observe(b)});
+})();
+// Conta: roda só no navegador do visitante, não envia nem guarda nada.
+(function(){
+  var c=document.getElementById('conv'),p=document.getElementById('part'),r=document.getElementById('res');
+  function n(v){v=v.replace(/[^0-9.,]/g,'');if(v.indexOf(',')>-1)v=v.replace(/\./g,'').replace(',','.');else if(/\.\d{3}$/.test(v))v=v.replace(/\./g,'');return parseFloat(v)}
+  function f(){
+    var a=n(c.value),b=n(p.value);r.textContent='';
+    if(!(a>0&&b>0)){r.textContent='Preencha os dois valores para ver a conta.';return}
+    var x=Math.round(b/a*10)/10;
+    if(x<=1){r.textContent='Com esses valores, a consulta particular não paga mais que a do convênio.';return}
+    var s=document.createElement('strong');s.textContent=x.toLocaleString('pt-BR')+(x<2?' consulta':' consultas')+' de convênio';
+    r.append(s,'É o que você precisa fazer para chegar no valor de uma particular.');
+  }
+  c.addEventListener('input',f);p.addEventListener('input',f);
+})();
+</script>
+</body>
+</html>
